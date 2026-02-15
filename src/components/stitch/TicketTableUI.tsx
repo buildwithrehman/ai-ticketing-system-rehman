@@ -61,7 +61,7 @@ export default function TicketTableUI({ tickets }: TicketTableUIProps) {
                     <td className="px-6 py-3">
                       <span className={cn(
                         "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium",
-                        getPriorityColor(ticket.priority)
+                        getPriorityColor(ticket.priority || "Normal")
                       )}>
                         {ticket.priority || "Normal"}
                       </span>
