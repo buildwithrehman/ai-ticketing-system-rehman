@@ -1,0 +1,222 @@
+[
+  {
+    "id": "TKT-001",
+    "title": "VPN connection dropping every 15 minutes",
+    "description": "I've been experiencing VPN disconnections since Monday morning. Getting error ERR_TUNNEL_CONNECTION_FAILED. Using Cisco AnyConnect on Windows 11. Already tried restarting my laptop. This is extremely frustrating as I cannot complete my pull requests.",
+    "user_name": "Sarah Chen",
+    "user_email": "sarah.chen@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Network",
+    "created_at": "2025-02-14T09:30:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "title": "WiFi disconnected in main conference room",
+    "description": "URGENT!!! The WiFi signal in Conference Room A keeps dropping during the all-hands meeting. Presenters are unable to share screens. Need someone from IT immediately.",
+    "user_name": "Michael Ross",
+    "user_email": "michael.ross@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Network",
+    "created_at": "2025-02-14T10:15:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "title": "Internet speed is unusable",
+    "description": "Web pages are taking forever to load. Speedtest shows 2Mbps down. I can barely access Jira. Is there a network outage in the marketing department?",
+    "user_name": "Jessica Day",
+    "user_email": "jessica.day@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Network",
+    "created_at": "2025-02-13T14:45:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "title": "Cisco VPN connection failed error",
+    "description": "Hi IT, my VPN keeps disconnecting every 10-15 mins. It says tunnel connection failed. I'm on Windows 11. I rebooted but same issue. Can't work like this.",
+    "user_name": "David Miller",
+    "user_email": "david.miller@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Network",
+    "created_at": "2025-02-14T11:20:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "title": "DNS failing for internal gitlab",
+    "description": "Cannot resolve gitlab.internal.domain. Getting NXDOMAIN error. External sites work fine. Checked /etc/resolv.conf and it looks correct.",
+    "user_name": "Robert Smith",
+    "user_email": "robert.smith@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Network",
+    "created_at": "2025-02-12T16:00:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "title": "Suspicious email about payroll update",
+    "description": "Received an email from 'hr-updates@payrol-services.net' asking me to verify my bank details urgently. The link looks suspicious. Forwarded it to security@company.com but opening a ticket too.",
+    "user_name": "Emily Davis",
+    "user_email": "emily.davis@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Security",
+    "created_at": "2025-02-14T08:05:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "title": "Okta alert: New login from Russia",
+    "description": "I just got an Okta push notification for a login from Moscow. I am in New York. I denied it. Do I need to change my password?",
+    "user_name": "James Wilson",
+    "user_email": "james.wilson@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Security",
+    "created_at": "2025-02-14T09:12:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "title": "Malware detected by Windows Defender",
+    "description": "Defender quarantined a file 'invoice_Q4.pdf.exe' that I downloaded from an email attachment. It says Trojan:Win32/Emotet. Please scan my machine.",
+    "user_name": "Linda Martinez",
+    "user_email": "linda.martinez@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Security",
+    "created_at": "2025-02-12T13:30:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "title": "Laptop overheating deeply",
+    "description": "My MacBook Pro is extremely hot to the touch and the fans are spinning at max speed constantly, even with no apps open. It shut down automatically twice today.",
+    "user_name": "Thomas Anderson",
+    "user_email": "thomas.anderson@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Hardware",
+    "created_at": "2025-02-11T10:00:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "title": "Printer on 4th floor jam error",
+    "description": "HP LaserJet M605 keeps showing 'Paper Jam in Tray 2' but there is no paper there. We've opened all doors and checked. Cannot print implementation plan.",
+    "user_name": "Karen White",
+    "user_email": "karen.white@company.com",
+    "priority": "Low",
+    "status": "Open",
+    "category": "Hardware",
+    "created_at": "2025-02-13T15:20:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "title": "External monitor not detected",
+    "description": "Connecting my Dell monitor via USB-C and it says 'No Signal'. Tried different cable and port. Monitor works with another laptop.",
+    "user_name": "Kevin Brown",
+    "user_email": "kevin.brown@company.com",
+    "priority": "Low",
+    "status": "Open",
+    "category": "Hardware",
+    "created_at": "2025-02-10T11:45:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "title": "Keyboard spacebar stuck",
+    "description": "Spilled some coffee on my keyboard yesterday. Cleaned it but now spacebar is sticky and doesn't register half the time. Need replacement.",
+    "user_name": "Susan Clark",
+    "user_email": "susan.clark@company.com",
+    "priority": "Low",
+    "status": "Open",
+    "category": "Hardware",
+    "created_at": "2025-02-14T08:45:00Z"
+  },
+  {
+    "id": "TKT-013",
+    "title": "Outlook crashes on launch",
+    "description": "Every time I open Outlook, it shows the splash screen then immediately closes. No error message. I've tried safe mode but it still happens. I need access to my emails urgently for client meetings.",
+    "user_name": "Daniel Lewis",
+    "user_email": "daniel.lewis@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Application",
+    "created_at": "2025-02-12T09:30:00Z"
+  },
+  {
+    "id": "TKT-014",
+    "title": "Teams camera not working",
+    "description": "In Teams calls, my camera is black. It works in Zoom and Photo Booth. Teams settings show 'No camera available'. Permisisons are granted in System Settings.",
+    "user_name": "Patricia Hall",
+    "user_email": "patricia.hall@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Application",
+    "created_at": "2025-02-13T08:50:00Z"
+  },
+  {
+    "id": "TKT-015",
+    "title": "Excel freezes with large sheet",
+    "description": "Opening the 'Financial_FY24_Q1.xlsx' file causes Excel to hang indefinitely (Not Responding). File size is 45MB. I have 16GB RAM.",
+    "user_name": "Christopher Lee",
+    "user_email": "christopher.lee@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Application",
+    "created_at": "2025-02-11T14:15:00Z"
+  },
+  {
+    "id": "TKT-016",
+    "title": "Outlook keeps closing itself",
+    "description": "My Outlook app is broken. It opens for a second then dies. Tried rebooting. Same thing. Can't read email.",
+    "user_name": "Amanda Young",
+    "user_email": "amanda.young@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Application",
+    "created_at": "2025-02-12T10:00:00Z"
+  },
+  {
+    "id": "TKT-017",
+    "title": "Salesforce login failed",
+    "description": "Cannot login to Salesforce. Getting 'Invalid SSO credentials' error. My Okta dashboard works fine for other apps.",
+    "user_name": "Steven King",
+    "user_email": "steven.king@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Access",
+    "created_at": "2025-02-13T13:00:00Z"
+  },
+  {
+    "id": "TKT-018",
+    "title": "File server Z: drive inaccessible",
+    "description": "Trying to open Z: drive and it times out. 'Network path not found'. Everyone in my row has the same issue.",
+    "user_name": "Laura Scott",
+    "user_email": "laura.scott@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Infrastructure",
+    "created_at": "2025-02-10T09:00:00Z"
+  },
+  {
+    "id": "TKT-019",
+    "title": "Production DB query timeout",
+    "description": "The main dashboard query is timing out after 30s. Logs show heavy lock contention on the 'users' table. This is affecting customer logins.",
+    "user_name": "Brian Green",
+    "user_email": "brian.green@company.com",
+    "priority": "High",
+    "status": "Open",
+    "category": "Infrastructure",
+    "created_at": "2025-02-14T10:00:00Z"
+  },
+  {
+    "id": "TKT-020",
+    "title": "AWS S3 upload errors",
+    "description": "Our backup script is failing with 503 Slow Down errors when uploading to S3 bucket 'company-logs-archive'. We might need to increase retry backoff.",
+    "user_name": "Nancy Adams",
+    "user_email": "nancy.adams@company.com",
+    "priority": "Medium",
+    "status": "Open",
+    "category": "Infrastructure",
+    "created_at": "2025-02-11T11:30:00Z"
+  }
+]

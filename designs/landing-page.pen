@@ -1,0 +1,380 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "yX294",
+      "x": 0,
+      "y": 0,
+      "name": "Landing Page",
+      "width": 1440,
+      "height": 1200,
+      "fill": "#F8FAFC",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "MtPV2",
+          "name": "Hero Placeholder",
+          "width": "fill_container",
+          "height": 500,
+          "fill": "#F1F5F9",
+          "layout": "vertical",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "CVYBX",
+              "name": "heroText",
+              "fill": "#94A3B8",
+              "content": "Hero Section Placeholder",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "prompt",
+              "id": "ktWBO",
+              "width": 250,
+              "height": 219
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VrkKU",
+          "name": "Features Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "oEhwT",
+              "name": "grid",
+              "width": "fill_container",
+              "gap": 32,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TMKB1",
+                  "name": "card1",
+                  "width": 350,
+                  "height": 300,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "laaJu",
+                      "name": "icon1Bg",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#F3E8FF",
+                      "cornerRadius": 32,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bcxwW",
+                          "name": "icon1",
+                          "fill": "#9333EA",
+                          "content": "⚡",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "INQrp",
+                      "name": "title1",
+                      "fill": "#111827",
+                      "content": "Instant Classification",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MvST1",
+                      "name": "desc1",
+                      "fill": "#6B7280",
+                      "content": "AI analyzes tickets with 95% accuracy",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x9YZQ",
+                  "name": "card2",
+                  "width": 350,
+                  "height": 300,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dty5m",
+                      "name": "icon2Bg",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#EFF6FF",
+                      "cornerRadius": 32,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "o2fqn",
+                          "name": "icon2",
+                          "fill": "#2563EB",
+                          "content": "🎯",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "cKP4I",
+                      "name": "title2",
+                      "fill": "#111827",
+                      "content": "Smart Prioritization",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UEsgn",
+                      "name": "desc2",
+                      "fill": "#6B7280",
+                      "content": "Automatic priority detection",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "hu3NE",
+                  "name": "card3",
+                  "width": 350,
+                  "height": 300,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xll6D",
+                      "name": "icon3Bg",
+                      "width": 64,
+                      "height": 64,
+                      "fill": "#EEF2FF",
+                      "cornerRadius": 32,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b4Dcx",
+                          "name": "icon3",
+                          "fill": "#4F46E5",
+                          "content": "🛡️",
+                          "fontFamily": "Inter",
+                          "fontSize": 24,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "9x7Dh",
+                      "name": "title3",
+                      "fill": "#111827",
+                      "content": "Duplicate Detection",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "bold"
+                    },
+                    {
+                      "type": "text",
+                      "id": "auLCe",
+                      "name": "desc3",
+                      "fill": "#6B7280",
+                      "content": "Identifies similar tickets",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "id": "T4Y63",
+          "name": "note1",
+          "width": 0,
+          "height": 0,
+          "content": "Use Next.js Link for all navigation buttons"
+        },
+        {
+          "type": "note",
+          "id": "84eQR",
+          "name": "note2",
+          "width": 0,
+          "height": 0,
+          "content": "Add smooth scroll to features section"
+        },
+        {
+          "type": "note",
+          "id": "BrPxl",
+          "name": "note3",
+          "width": 0,
+          "height": 0,
+          "content": "Animate hero elements on load (fade-in)"
+        },
+        {
+          "type": "note",
+          "id": "hcjcr",
+          "name": "note4",
+          "width": 0,
+          "height": 0,
+          "content": "Make responsive - stack on mobile"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "F4ll7",
+      "x": 1600,
+      "y": 0,
+      "name": "Submit Form",
+      "width": 900,
+      "height": 1200,
+      "fill": "#FFFFFF",
+      "children": [
+        {
+          "type": "note",
+          "id": "gMvS6",
+          "name": "note5",
+          "width": 0,
+          "height": 0,
+          "content": "Connect to /api/tickets/analyze endpoint"
+        },
+        {
+          "type": "note",
+          "id": "a1PSw",
+          "name": "note6",
+          "width": 0,
+          "height": 0,
+          "content": "Add loading spinner on submit"
+        },
+        {
+          "type": "note",
+          "id": "N8z0K",
+          "name": "note7",
+          "width": 0,
+          "height": 0,
+          "content": "Show AI classification in success modal"
+        },
+        {
+          "type": "note",
+          "id": "Mbmch",
+          "name": "note8",
+          "width": 0,
+          "height": 0,
+          "content": "Validate: title min 5 chars, description min 20 chars"
+        },
+        {
+          "type": "note",
+          "id": "DQaHv",
+          "name": "note9",
+          "width": 0,
+          "height": 0,
+          "content": "Auto-redirect to /dashboard after 3 seconds"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "0yvML",
+      "x": 2600,
+      "y": 0,
+      "name": "Dashboard",
+      "width": 1440,
+      "height": 1200,
+      "fill": "#F8FAFC",
+      "children": [
+        {
+          "type": "note",
+          "id": "Upz5a",
+          "name": "note10",
+          "width": 0,
+          "height": 0,
+          "content": "Fetch data from sample-tickets.json"
+        },
+        {
+          "type": "note",
+          "id": "3wUjA",
+          "name": "note11",
+          "width": 0,
+          "height": 0,
+          "content": "Add real-time search filtering"
+        },
+        {
+          "type": "note",
+          "id": "lfooL",
+          "name": "note12",
+          "width": 0,
+          "height": 0,
+          "content": "Click row to show detail modal"
+        },
+        {
+          "type": "note",
+          "id": "rLOBO",
+          "name": "note13",
+          "width": 0,
+          "height": 0,
+          "content": "Color-code: High=red, Medium=yellow, Low=green"
+        }
+      ]
+    }
+  ]
+}
